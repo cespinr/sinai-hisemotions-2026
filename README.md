@@ -20,7 +20,6 @@ Two model variants with complementary inductive biases are combined into a final
 sinai-hisemotions-2026/
 ├── model1_hisemotions2026.ipynb   # Model 1: LR 5e-6, 10 epochs, dev repeat x3
 ├── model2_hisemotions2026.ipynb   # Model 2: LR 3e-6, 12 epochs, dev repeat x5
-└── requirements.txt
 ```
 
 ## Requirements
