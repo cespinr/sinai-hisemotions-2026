@@ -25,11 +25,9 @@ sinai-hisemotions-2026/
 
 ## Requirements
 
-```bash
-pip install -r requirements.txt
-```
+The notebooks are designed to run on **Google Colab** with no additional installations required. All dependencies (PyTorch, Transformers, scikit-learn, pandas, numpy) are pre-installed in the Colab environment.
 
-Main dependencies: `transformers`, `torch`, `scikit-learn`, `pandas`, `numpy`.
+> **Important:** Do not run `pip install transformers==4.40.0` — it breaks the `bert_siglo_oro` tokenizer. Use Colab's default Transformers version.
 
 ## Data
 
