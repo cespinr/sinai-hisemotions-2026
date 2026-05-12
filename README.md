@@ -44,6 +44,11 @@ The `bert_siglo_oro` model must be placed at:
 
 The notebooks are designed for Google Colab with Google Drive mounted. Open either notebook in Colab, mount your Drive, and run all cells sequentially.
 
+## Models and Additional Data
+
+The `bert_siglo_oro` model and the additionally annotated fragments used in this system are available upon request. Contact the authors at 
+cesar.espinr@ug.edu.ec.
+
 ## Reference
 
 If you use this code, please cite:
